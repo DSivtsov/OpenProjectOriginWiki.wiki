@@ -1,5 +1,3 @@
-# Factory
-
 ![Factory Diagram](https://i.imgur.com/8cleBXk.png)
 
 Without some sort of abstraction, generic systems required to handle a variety of types must implement each creation implementation as well. For example, you must "new" non-abstract types such as Customer, "Instantiate" MonoBehaviours as a component on a GameObject, and "CreateInstance" ScriptableObjects. The **abstract factory pattern** allows for the creation of various types without the knowledge of their specific creation implementation.
