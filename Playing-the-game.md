@@ -9,4 +9,4 @@ Simply open the scene contained in `/Scenes` named "TestingGround", and press Pl
 To play the game from the beginning, start from the scene "Initialization", contained in `/Scenes`. This replicates the flow that the players experience in the game build.
 
 ### Create a new scene
-To create a new scene and be able to control the character in it, follow the setup instructions in the [specific page](#).
+To create a new scene and be able to control the character in it, follow the setup instructions in the [specific page](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene).
