@@ -5,7 +5,7 @@
 * Building
 
 ### Game systems
-C# systems explained, with API examples. For programmers.
+The game logic explained, with API examples. For programmers.
 * Event system
 * State machine
 * [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pooling)
