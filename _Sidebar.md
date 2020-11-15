@@ -5,7 +5,7 @@
 * Building
 
 ### Game systems
-The game systems explained, with API examples.
+The game systems explained, with API examples. For programmers.
 * Event system
 * State machine
 * [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pool)
@@ -15,3 +15,10 @@ The game systems explained, with API examples.
     * Dialogue system
     * Cutscenes system
 * Inventory
+
+### Game design
+How-tos for designers to build quests, add new items, and narrative.
+* Adding quests
+* Adding items
+* Creating dialogues
+* Making a cutscene
