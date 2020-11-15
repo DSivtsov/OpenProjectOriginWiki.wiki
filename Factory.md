@@ -5,14 +5,12 @@ Without some sort of abstraction, generic systems required to handle a variety o
 In this game for instance, we use it a lot in our [Object Pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pooling) solution.
 
 ## Table of Contents
-
-- [Factory](#factory)
-  - [Table of Contents](#table-of-contents)
-    - [New-able type with an empty constructor](#new-able-type-with-an-empty-constructor)
-    - [New-able type with constructor arguments](#new-able-type-with-constructor-arguments)
-    - [Components](#components)
-    - [Components on prefabs](#components-on-prefabs)
-    - [ScriptableObjects](#scriptableobjects)
+- [New-able type with an empty constructor](#new-able-type-with-an-empty-constructor)
+- [New-able type with constructor arguments](#new-able-type-with-constructor-arguments)
+- [Components](#components)
+- [Components on prefabs](#components-on-prefabs)
+- [ScriptableObjects](#scriptableobjects)
+- [More info](#more-info)
 
 ### New-able type with an empty constructor
 
@@ -110,3 +108,6 @@ public class ConfigFactorySO : FactorySO<ConfigSO>
     }
 }
 ```
+
+### More info
+- (Factory method pattern, on Wikipedia)[https://en.wikipedia.org/wiki/Factory_method_pattern]
