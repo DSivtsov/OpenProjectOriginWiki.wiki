@@ -1,6 +1,6 @@
 Welcome to the Wiki for Open Project #1: **Chop Chop**!
 
-This is intended to be an instruction manual for the project. (Almost) all of the game's systems and components are explained here, so you can download the project using Git, and start exploring it using this Wiki as documentation.
+This is intended to be an **instruction manual** for the project. (Almost) all of the game's systems and components are explained here, so you can download the project using Git, and start exploring it using this Wiki as documentation.
 
 All pages are in continuous evolution as the game changes during its development, so check them out again before you modify a system, to make sure you are up to date with the changes.
 
