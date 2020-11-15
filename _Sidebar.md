@@ -1,7 +1,7 @@
 [Home](https://github.com/UnityTechnologies/open-project-1/wiki)
 ### Exploring the project
 * [Playing the game in Unity](https://github.com/UnityTechnologies/open-project-1/wiki/Playing-the-game)
-* [Creating a new playable Scene](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene)
+* [Creating a new playable scene](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene)
 * Building
 
 ### Game systems
