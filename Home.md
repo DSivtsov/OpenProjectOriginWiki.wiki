@@ -1,4 +1,4 @@
-Welcome to the Wiki for Open Project #1: Chop Chop!
+Welcome to the Wiki for Open Project #1: **Chop Chop**!
 
 This is intended to be an instruction manual for the project. (Almost) all of the game components are explained here, so download the project using Git, and start exploring it using this Wiki as documentation.
 
