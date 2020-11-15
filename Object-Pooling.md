@@ -1,15 +1,15 @@
 ![Pool Diagram](https://i.imgur.com/mhhSsx4.png)
 
-Object pooling aims to alleviate the performance hit of instantiating/destroying many objects by activating/deactivating the objects instead, reusing objects when needed.
+Object pooling aims to alleviate the performance hit of instantiating/destroying many objects by instantiating them beforehand, and then activating/deactivating the objects instead, reusing objects when needed.
+
+This is a common pattern in videogames even outside of Unity, but we have enriched it by using some Unity-specific features like ScriptableObjects as templates to setup pools directly in the Editor, without code.
 
 ## Table of Contents
-
-- [Pool](#pool)
-  - [Table of Contents](#table-of-contents)
-    - [Creating a new poolable type](#creating-a-new-poolable-type)
-    - [Creating a factory for the new poolable type](#creating-a-factory-for-the-new-poolable-type)
-    - [Creating a pool for the new poolable type](#creating-a-pool-for-the-new-poolable-type)
-    - [Using the pool](#using-the-pool)
+- [Creating a new poolable type](#creating-a-new-poolable-type)
+- [Creating a factory for the new poolable type](#creating-a-factory-for-the-new-poolable-type)
+- [Creating a pool for the new poolable type](#creating-a-pool-for-the-new-poolable-type)
+- [Using the pool](#using-the-pool)
+- [More info](#more-info)
 
 ### Creating a new poolable type
 
@@ -138,3 +138,7 @@ public class MyRuntimePoolManager : MonoBehaviour
 
 }
 ```
+
+### More info
+To learn more about object pooling in general, check out the following links:
+- [Intro to Object Pooling, on Unity Learn](https://learn.unity.com/tutorial/introduction-to-object-pooling)
