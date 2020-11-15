@@ -1,6 +1,8 @@
 ![Factory Diagram](https://i.imgur.com/8cleBXk.png)
 
-Without some sort of abstraction, generic systems required to handle a variety of types must implement each creation implementation as well. For example, you must "new" non-abstract types such as Customer, "Instantiate" MonoBehaviours as a component on a GameObject, and "CreateInstance" ScriptableObjects. The **abstract factory pattern** allows for the creation of various types without the knowledge of their specific creation implementation.
+Without some sort of abstraction, generic systems required to handle a variety of types must implement each creation implementation as well. For example, when you have to `new` non-abstract types such as Customer, `Instantiate` MonoBehaviours as a component on a GameObject, or `CreateInstance` ScriptableObjects. The abstract **Factory pattern** allows for the creation of various types without the knowledge of their specific creation implementation.
+
+In this game for instance, we use it a lot in our [Object Pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pooling) solution.
 
 ## Table of Contents
 
