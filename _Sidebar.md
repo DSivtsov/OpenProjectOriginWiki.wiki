@@ -9,7 +9,7 @@ The game logic explained, with API examples. For programmers.
 * Event system
 * State machine
 * [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pooling)
-    * [Factory](https://github.com/UnityTechnologies/open-project-1/wiki/Factory)
+* [Factory](https://github.com/UnityTechnologies/open-project-1/wiki/Factory)
 * Audio system
 * Narrative
     * Dialogue system
