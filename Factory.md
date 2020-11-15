@@ -110,4 +110,4 @@ public class ConfigFactorySO : FactorySO<ConfigSO>
 ```
 
 ### More info
-- (Factory method pattern, on Wikipedia)[https://en.wikipedia.org/wiki/Factory_method_pattern]
+- [Factory method pattern, on Wikipedia](https://en.wikipedia.org/wiki/Factory_method_pattern)
