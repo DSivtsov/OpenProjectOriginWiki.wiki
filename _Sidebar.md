@@ -1,4 +1,7 @@
 [Wiki home](https://github.com/UnityTechnologies/open-project-1/wiki)
+### Project setup
+* Creating a playable scene
+
 ### Game systems
 * Event system
 * State machine
