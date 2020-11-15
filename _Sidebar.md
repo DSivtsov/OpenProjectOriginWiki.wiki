@@ -1,6 +1,8 @@
 [Wiki home](https://github.com/UnityTechnologies/open-project-1/wiki)
 ### Project setup
-* Creating a playable scene
+* Testing the game in Unity
+* Creating a new playable scene
+* Building
 
 ### Game systems
 * Event system
