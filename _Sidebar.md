@@ -1,6 +1,6 @@
 [Home](https://github.com/UnityTechnologies/open-project-1/wiki)
 ### Exploring the project
-* Testing the game in Unity
+* [Playing the game in Unity](https://github.com/UnityTechnologies/open-project-1/wiki/Playing-the-game)
 * Creating a new playable scene
 * Building
 
