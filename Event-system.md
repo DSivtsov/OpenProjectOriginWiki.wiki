@@ -1,4 +1,4 @@
-![Event System Diagram](https://drive.google.com/uc?export=view&id=1hv6zZvsAzrtAKLaRx9VFavt4k-GaMJ13)
+![Event System Diagram](https://imgur.com/SK944jh.png)
 
 The ScriptableObject event system is a way to avoid the use of the Singleton pattern. We want to avoid using the latter for multiple reasons such as the fact that it allows rigid connections between the systems since it’s not modular. In addition, the pattern does not allow the systems to exist separately and they will always depend on each other. This is of course hard to maintain and reuse. 
 
