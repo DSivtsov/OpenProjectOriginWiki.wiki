@@ -1,66 +1,48 @@
-![Pool Diagram](https://i.imgur.com/mhhSsx4.png)
+![Pool Diagram](https://i.imgur.com/uqZy52F.png)
 
 Object pooling aims to alleviate the performance hit of instantiating/destroying many objects by instantiating them beforehand, and then activating/deactivating the objects instead, reusing objects when needed.
 
 This is a common pattern in videogames even outside of Unity, but we have enriched it by using some Unity-specific features like ScriptableObjects as templates to setup pools directly in the Editor, without code.
 
 ## Table of Contents
-- [Creating a new poolable type](#creating-a-new-poolable-type)
-- [Creating a factory for the new poolable type](#creating-a-factory-for-the-new-poolable-type)
-- [Creating a pool for the new poolable type](#creating-a-pool-for-the-new-poolable-type)
+- [Creating a factory for the new type](#creating-a-factory-for-the-new-type)
+- [Creating a pool for the new type](#creating-a-pool-for-the-new-type)
 - [Using the pool](#using-the-pool)
 - [More info](#more-info)
 
-### Creating a new poolable type
-
-```cs
-using UOP1.Pool;
-using UnityEngine;
-
-public class MyPoolableComponent : MonoBehaviour, IPoolable
-{
-	public void OnRequest()
-	{
-	}
-
-	public void OnReturn(Action onReturned)
-	{
-		onReturned.Invoke();
-	}
-}
-```
-
-### Creating a factory for the new poolable type
+### Creating a factory for the new type
 
 ```cs
 using UnityEngine;
 using UOP1.Factory;
 
-[CreateAssetMenu(fileName = "MyPoolableComponentFactory", menuName = "Factory/MyPoolableComponent")]
-public class MyPoolableComponentFactorySO : FactorySO<MyPoolableComponent>
+[CreateAssetMenu(fileName = "MyComponentFactory", menuName = "Factory/MyComponent")]
+public class MyComponentFactorySO : FactorySO<MyComponent>
 {
-    public override MyPoolableComponent Create(){
-        return new GameObject("MyPoolableComponent").AddComponent<MyPoolableComponent>();
+    public override MyComponent Create(){
+        return new GameObject("MyComponent").AddComponent<MyComponent>();
     }
 }
 ```
 
-### Creating a pool for the new poolable type
+Also, check out the page for the [Factory implementation](https://github.com/UnityTechnologies/open-project-1/wiki/Factory) we have created for the game.
+
+### Creating a pool for the new type
 
 ```cs
 using UnityEngine;
 using UOP1.Pool;
 using UOP1.Factory;
 
-[CreateAssetMenu(fileName = "MyPoolableComponentPool", menuName = "Pool/MyPoolableComponent")]
-public class MyPoolableComponentPoolSO : ComponentPoolSO<MyPoolableComponent>
+[CreateAssetMenu(fileName = "MyComponentPool", menuName = "Pool/MyComponent")]
+public class MyComponentPoolSO : ComponentPoolSO<MyComponent>
 {
 	[SerializeField]
-	private MyPoolableComponentFactorySO _factory;
+	private MyComponentFactorySO _factory;
 	[SerializeField]
 	private int _initialPoolSize;
 
-	public override IFactory<MyPoolableComponent> Factory
+	public override IFactory<MyComponent> Factory
 	{
 		get
 		{
@@ -68,7 +50,7 @@ public class MyPoolableComponentPoolSO : ComponentPoolSO<MyPoolableComponent>
 		}
 		set
 		{
-			_factory = value as MyPoolableComponentFactorySO;
+			_factory = value as MyComponentFactorySO;
 		}
 	}
 
@@ -100,13 +82,13 @@ using UnityEngine;
 public class MyPoolManager : MonoBehaviour
 {
 	[SerializeField]
-	private MyPoolableComponentPoolSO _pool = default;
+	private MyComponentPoolSO _pool = default;
 
 	private void Start()
 	{
-		MyPoolableComponent myPoolableComponent = _pool.Request();
+		MyComponent myComponent = _pool.Request();
         //Do something with it
-		_pool.Return(myPoolableComponent);
+		_pool.Return(myComponent);
 	}
 }
 ```
@@ -123,22 +105,24 @@ public class MyRuntimePoolManager : MonoBehaviour
 	[SerializeField]
 	private int _initialPoolSize = 5;
 
-	private MyPoolableComponentPoolSO _pool;
+	private MyComponentPoolSO _pool;
 
 	private void Start()
 	{
-		_pool = ScriptableObject.CreateInstance<MyPoolableComponentPoolSO>();
+		_pool = ScriptableObject.CreateInstance<MyComponentPoolSO>();
 		_pool.name = gameObject.name;
-		_pool.Factory = ScriptableObject.CreateInstance<MyPoolableComponentFactorySO>();;
+		_pool.Factory = ScriptableObject.CreateInstance<MyComponentFactorySO>();;
 		_pool.InitialPoolSize = _initialPoolSize;
-		MyPoolableComponent myPoolableComponent = _pool.Request();
+		MyComponent myComponent = _pool.Request();
 		//Do something with it
-		_pool.Return(myPoolableComponent);
+		_pool.Return(myComponent);
 	}
 
 }
 ```
 
 ### More info
+
 To learn more about object pooling in general, check out the following links:
+
 - [Intro to Object Pooling, on Unity Learn](https://learn.unity.com/tutorial/introduction-to-object-pooling)
