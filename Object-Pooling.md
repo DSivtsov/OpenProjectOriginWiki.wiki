@@ -111,7 +111,7 @@ public class MyRuntimePoolManager : MonoBehaviour
 	{
 		_pool = ScriptableObject.CreateInstance<MyComponentPoolSO>();
 		_pool.name = gameObject.name;
-		_pool.Factory = ScriptableObject.CreateInstance<MyComponentFactorySO>();;
+		_pool.Factory = ScriptableObject.CreateInstance<MyComponentFactorySO>();
 		_pool.InitialPoolSize = _initialPoolSize;
 		MyComponent myComponent = _pool.Request();
 		//Do something with it
