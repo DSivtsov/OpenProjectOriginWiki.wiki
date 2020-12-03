@@ -2,30 +2,47 @@
 
 This ScriptableObject-based event system is our solution to create a solid game architecture and make objects communicate with each other, at the same time avoiding the use of the Singleton pattern.
 
-As a side note, the reasons why we want to avoid using Singletons are multiple. They create rigid connections between different systems in the game, and that makes it so they can't exist separately and they will always depend on each other (i.e. _SystemA always requires SystemB in the scene to work_, and so on). This is of course hard to maintain and reuse, and makes testing individual systems harder without testing the whole game.
+The reasons why we want to avoid using Singletons are multiple. They create rigid connections between different systems in the game, and that makes it so they can't exist separately and they will always depend on each other (i.e. _SystemA always requires SystemB in the scene to work_, and so on). This is of course hard to maintain and reuse, and makes testing individual systems harder without testing the whole game.
 
-At the base of the system we have a series of ScriptableObjects that we call "Event Channels". They act as channels (like a radio) on which scripts can "broadcast" events. Other scripts can in turn listen to a specific channel, and they would pick that event up, and implement a reaction (callback) to it.
+**How it works**  
+At the base of the system we have a series of ScriptableObjects that we call "Event Channels". They act as channels (like a radio) on which scripts can "broadcast" events. Other scripts can in turn listen to a specific channel, and they would pick that event up, and implement a reaction (callback) to it. The graph at the top of this page visualises this structure.
 
-For instance, an event can be raised when entering a trigger collider, or by performing an action like pressing a UI or even physical button. Once the event is raised we have what we call an "Event listener", which will be basically waiting to act. In the graph above you can visualize this system better. Both the script that fires the event and the event listener are Monobehaviours. Since we are using the ScriptableObject Event Channel (which is an asset) to connect the 2 systems, those Monobehaviours can live in 2 different scenes in a completely independent way.
+Both the script that fires the event and the event listener are Monobehaviours. Since we are using the ScriptableObject Event Channel (which is an asset) to connect the 2 systems, those Monobehaviours can live in 2 different scenes in a completely independent way.
+
+For instance, an event can be raised when pressing a button, and broadcasted on a "Button_X_Pressed" Event Channel ScriptableObject. On the other hand, we can have one or more objects listening to this event and react with different functionality: one of them spawns some particles, one plays a sound, one starts a cutscene.
 
 ## Table of Contents
 - [Events channels in the project](#event-channels-in-the-project)
-- [Creating an Event Channel ScriptableObject](#creating-an-Event-Channel-ScriptableObject)
-- [Setting up an Event Listener](#Setting-up-an-Event-listener)
+- Using the system
+     - [Creating an Event Channel ScriptableObject](#creating-an-Event-Channel-ScriptableObject)
+     - [Setting up an Event Listener](#Setting-up-an-Event-listener)
+     - [Have a Script Broadcast on an Event Channel](#have-a-script-broadcast-on-an-event-channel)
 - [Add a new type of Event Channel](#adding-a-new-type-of-Event-Channel)
 - [Add a new type of Listener - Example](#adding-a-new-type-of-Listener)
 - [More info](#more-info)
 
 ### Event Channels in the project
-Events can be raised with or without parameters. Here is a few examples of events we have in the project:
+Events can be raised with or without parameters. Here is a few examples of event channels we have in the project:
 * **Void Events** are events that are raised with no parameters. A good example of this is when we raise an event to quit the game. 
 * **Int Events** are events that are raised with an `int `parameter. We can use them when we unlock an achievement, for instance, by passing the achievement ID.
 * **Load Events** are events that are raised with 2 parameters, an array of `GameScene` which contain the data about the scenes we want to load, and a `bool` parameter to specify if we want to display a loading screen.
 
-More types of channels will be added in time. Check the `/Scripts/Events/ScriptableObjects/` folder to find all the scripts that define Event Channels.
+More types of channels will be added in time. Check the `/Scripts/Events/ScriptableObjects/` folder to find all the scripts that define Event Channels ScriptableObjects.
 
 ### Creating an Event Channel ScriptableObject
 To create an event channel, right-click in the Project window, then under "Game Event" choose the type of event channel that best fits your case, and give it a descriptive name. The channel is ready to be used.
+
+### Have a script broadcast on an Event Channel
+To have any piece of code raise an event, you only need one line of code, provided you have a reference to a SO that acts as the channel. For instance, to have an object fire an event when another object enter its collider trigger:
+
+```cs
+public VoidEventChannelSO OnTriggerEnterEventChannel;
+
+private void OnTriggerEnter(Collider other)
+{
+	OnTriggerEnterEventChannel.RaiseEvent();
+}
+```
 
 ### Setting up an Event Listener
 There are many ways to listen for events on an Event Channel. The object that listens could be an independent MonoBehaviour script that does just that, or the listening part could be just included in another script.
