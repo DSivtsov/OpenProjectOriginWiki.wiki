@@ -22,8 +22,10 @@ Events can be raised with or without parameters. Here is a few examples of event
 * **Int Events** are events that are raised with an `int `parameter. We can use them when we unlock an achievement, for instance, by passing the achievement ID.
 * **Load Events** are events that are raised with 2 parameters, an array of `GameScene` which contain the data about the scenes we want to load, and a `bool` parameter to specify if we want to display a loading screen.
 
+More types of channels will be added in time. Check the `/Scripts/Events/ScriptableObjects/` folder to find all the scripts that define Event Channels.
+
 ### Creating an Event Channel ScriptableObject
-To create an event channel, right-click in the Project window, then under "Game Event" choose the type of event channel that best fits your case.
+To create an event channel, right-click in the Project window, then under "Game Event" choose the type of event channel that best fits your case, and give it a descriptive name. The channel is ready to be used.
 
 ### Setting up an Event Listener
 There are many ways to listen for events on an Event Channel. The object that listens could be an independent MonoBehaviour script that does just that, or the listening part could be just included in another script.
