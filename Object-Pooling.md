@@ -1,4 +1,4 @@
-![Pool Diagram](https://i.imgur.com/uqZy52F.png)
+![Pool Diagram](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/Pool_diagram.png)
 
 Object pooling aims to alleviate the performance hit of instantiating/destroying many objects by instantiating them beforehand, and then activating/deactivating the objects instead, reusing objects when needed.
 
