@@ -1,4 +1,4 @@
-![Factory Diagram](https://i.imgur.com/8cleBXk.png)
+![Factory Diagram](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/Factory_diagram.png)
 
 Without some sort of abstraction, generic systems required to handle a variety of types must implement the creation of each type independently, leading to a lot of boilerplate code. This can be the case when you have to `new` many non-abstract types (such as Customer, User, etc.), `Instantiate` MonoBehaviours as components on a GameObject, or `CreateInstance` of ScriptableObjects. The abstract **Factory pattern** allows for the creation of various types without the knowledge of their specific creation implementation.
 
