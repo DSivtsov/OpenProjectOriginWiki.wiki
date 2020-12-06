@@ -1,4 +1,4 @@
-We have created a custom toon shader using ShaderGraph which we use for both characters and environments, to create a very specific look for the game to match our concept art. You can find the base shader and all its variations in the folder `/Assets/Shaders/`.
+We have created a custom toon shader using ShaderGraph which we use for both characters and environments, to create a very specific look for the game to match our concept art. You can find the base shader and all its variations in the folder `/Shaders/`.
 
 This article helps you orient yourself in the different ShaderGraphs and Subgraphs, and is mostly referring to the base shader, called `Toon.shadergraph`. For additional effects such as wind, dissolve, tinting; refer to the [Shader Add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-Add-ons) page.
 
@@ -31,7 +31,7 @@ Notice that the lighting subgraphs rely on a variety of shader keywords, such as
 - `_ADDITIONAL_LIGHT_SHADOWS` (Shader Feature - Global)
 
 #### Custom HLSL
-The main light and additional lights information is gathered using some custom HLSL, which is embedded in the graph using [Custom Function nodes](https://docs.unity3d.com/Packages/com.unity.shadergraph@10.2/manual/Custom-Function-Node.html). You can find the HLSL code in the folder `/Assets/Shaders/CustomHLSL/`.
+The main light and additional lights information is gathered using some custom HLSL, which is embedded in the graph using [Custom Function nodes](https://docs.unity3d.com/Packages/com.unity.shadergraph@10.2/manual/Custom-Function-Node.html). You can find the HLSL code in the folder `/Shaders/CustomHLSL/`.
 
 ### More info
 
