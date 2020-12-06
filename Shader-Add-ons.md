@@ -13,3 +13,4 @@ This allows us to have shaders for:
 To better understand this organisation, see the diagram below and check out the shader `Assets/Shaders/Toon_Wind.shadergraph` in the project:
 
 ![Shader Add-ons](https://github.com/UnityTechnologies/open-project-1/blob/main/Docs/WikiImages/ShaderAddons.png)
+_See this image bigger [on the task card](https://open.codecks.io/unity-open-project-1/decks/61-game-elements/card/17h-shader-add-on-effects) in the roadmap_
