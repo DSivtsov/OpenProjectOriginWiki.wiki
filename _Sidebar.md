@@ -1,5 +1,6 @@
 [Home](https://github.com/UnityTechnologies/open-project-1/wiki)
 ### Exploring the project
+* [Game architecture overview](https://github.com/UnityTechnologies/open-project-1/wiki/Game-Architecture-Overview)
 * [Playing the game in Unity](https://github.com/UnityTechnologies/open-project-1/wiki/Playing-the-game)
 * [Creating a new playable scene](https://github.com/UnityTechnologies/open-project-1/wiki/Creating-a-new-playable-scene)
 * Building
@@ -7,7 +8,7 @@
 ### Game systems
 The game logic explained, with API examples. For programmers.
 * [Event system](https://github.com/UnityTechnologies/open-project-1/wiki/Event-system)
-* State machine
+* [State machine](https://github.com/UnityTechnologies/open-project-1/wiki/State-Machine)
 * [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pooling)
 * [Factory](https://github.com/UnityTechnologies/open-project-1/wiki/Factory)
 * Audio system
