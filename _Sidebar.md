@@ -16,6 +16,10 @@ The game logic explained, with API examples. For programmers.
     * Cutscenes system
 * Inventory
 
+### Graphics
+* [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-Model)
+    * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-Add-ons)
+
 ### Game design
 How-tos for designers to expand the game's gameplay.
 * Adding quests
