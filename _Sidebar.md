@@ -9,17 +9,21 @@
 The game logic explained, with API examples. For programmers.
 * [Event system](https://github.com/UnityTechnologies/open-project-1/wiki/Event-system)
 * [State machine](https://github.com/UnityTechnologies/open-project-1/wiki/State-Machine)
+* Input
 * [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pooling)
 * [Factory](https://github.com/UnityTechnologies/open-project-1/wiki/Factory)
 * Audio system
 * Narrative
     * Dialogue system
     * Cutscenes system
-* Inventory
+* Inventory and Cooking
+* Combat
+* User Interface
 
 ### Graphics
 * [Shading model](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-Model)
     * [Shader add-ons](https://github.com/UnityTechnologies/open-project-1/wiki/Shader-Add-ons)
+* Baking GI
 
 ### Game design
 How-tos for designers to expand the game's gameplay.
