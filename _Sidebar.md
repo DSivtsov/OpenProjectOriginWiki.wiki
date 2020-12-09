@@ -8,7 +8,7 @@
 ### Game systems
 The game logic explained, with API examples. For programmers.
 * [Event system](https://github.com/UnityTechnologies/open-project-1/wiki/Event-system)
-> [GameSceneSOEditor](https://github.com/DSivtsov/OpenProjectOriginWiki/wiki/GameSceneSOEditor)
+    * [GameSceneSOEditor](https://github.com/DSivtsov/OpenProjectOriginWiki/wiki/GameSceneSOEditor)
 * [State machine](https://github.com/UnityTechnologies/open-project-1/wiki/State-Machine)
 * Input
 * [Object pooling](https://github.com/UnityTechnologies/open-project-1/wiki/Object-Pooling)
